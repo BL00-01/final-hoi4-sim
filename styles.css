@@ -1,0 +1,392 @@
+/* formatting */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  background-color: #262928;
+  justify-content: center;
+  align-items: center;
+}
+
+.center-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mainWindow {
+  width: 85%;
+  height: 80%;
+  background-color: white;
+  display: flex;
+  max-width: 1250px;
+}
+
+.sectorContainer {
+  width: 50%;
+  height: 100%;
+}
+
+.sectorContainer2 {
+  width: 50%;
+  height: 100%;
+}
+
+.flex {
+  display: flex;
+}
+
+.icon {
+  width: 15%;
+  aspect-ratio: 1;
+}
+
+@media only screen and (max-width: 755px) {
+  .mainWindow {
+    display: block;
+  }
+  .sectorContainer {
+    width: 100%;
+    height: 50%;
+  }
+  .pls-hide {
+    display: none;
+  }
+}
+
+/* formatting end */
+
+/* COLORS */
+.aqua {
+  background-color: aqua;
+}
+
+.purple {
+  background-color: rebeccapurple;
+}
+
+.red {
+  background-color: red;
+}
+
+.gray {
+  background: linear-gradient(to top, #282b28, #4b4f4b);
+}
+
+.dark-gray {
+  background-color: #151614;
+  border: 3px solid #2c2a2a;
+}
+
+.orange {
+  background-color: orange;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.tan {
+  background-color: tan;
+}
+
+.divisionBackground {
+  background: linear-gradient(to top, #151614, #232622);
+}
+
+.terrainModifiers {
+  background: linear-gradient(90deg, rgb(40, 46, 40) 0%, rgb(42, 50, 34) 100%);
+}
+
+.banner {
+  background: linear-gradient(
+    0deg,
+    rgba(23, 26, 22, 1) 0%,
+    rgba(63, 71, 66, 1) 50%,
+    rgb(71, 79, 71) 75%,
+    rgb(76, 88, 76) 85%,
+    rgb(85, 90, 84) 100%
+  );
+}
+
+/* containers */
+
+.smallBar {
+  width: 100%;
+  height: 10%;
+}
+
+.bigBar {
+  width: 100%;
+  height: 20%;
+}
+
+.helpPanel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.55);
+  overflow-y: auto;
+}
+
+.helpText {
+  text-align: left;
+  color: #f2eee4;
+  font-size: clamp(0.68rem, 0.65vw + 0.25rem, 0.86rem);
+  line-height: 1.3;
+  font-family: "Outfit", sans-serif;
+}
+
+.divContainer {
+  width: 100%;
+  height: 70%;
+  display: flex;
+}
+
+.supportCompany {
+  width: 20%;
+  height: 100%;
+}
+
+.divisionBar {
+  width: 16%;
+  height: 100%;
+}
+
+.gridBox {
+  width: 100%;
+  height: calc(100% / 5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.infoBox {
+  width: 100%;
+  height: 55%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 10px;
+  background: linear-gradient(180deg, #cbb58a 0%, #b79f72 100%);
+  border: 2px solid #594a30;
+  overflow-y: auto;
+  font-family: "Outfit", sans-serif;
+}
+
+.regimentIcon {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.statColumn {
+  display: flex;
+  flex-direction: column;
+  background: rgba(245, 235, 210, 0.45);
+  border: 1px solid rgba(89, 74, 48, 0.45);
+  padding: 6px 8px;
+  min-width: 0;
+}
+
+.statHeader {
+  font-weight: 700;
+  font-size: clamp(0.75rem, 0.8vw + 0.3rem, 0.95rem);
+  color: #261e12;
+  border-bottom: 1px solid rgba(89, 74, 48, 0.5);
+  padding-bottom: 3px;
+  margin-bottom: 4px;
+}
+
+.statRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px;
+  padding: 2px 0;
+  font-size: clamp(0.68rem, 0.65vw + 0.25rem, 0.85rem);
+  border-bottom: 1px dotted rgba(89, 74, 48, 0.22);
+}
+
+.statRow:last-child {
+  border-bottom: none;
+}
+
+.statRowStacked {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.statLabel {
+  color: #2f2516;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.statValue {
+  color: #161109;
+  font-weight: 700;
+  text-align: right;
+}
+
+.statEquipmentList {
+  text-align: left;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.regimentBox {
+  width: 95%;
+  max-width: 100%;
+  max-height: 85%;
+  aspect-ratio: 0.3 / 0.15;
+  margin-left: 15%;
+  margin-right: 15%;
+  background: radial-gradient(
+    circle,
+    rgba(21, 23, 21, 1) 0%,
+    rgb(40, 43, 40) 100%
+  );
+  border: solid 2px #5b5757;
+  position: relative;
+  overflow: hidden;
+}
+
+.regimentBox:hover {
+  cursor: pointer;
+  background: #1c1c1c;
+}
+
+.regimentBox:active {
+  background: #131313;
+  border: solid 1px #000;
+}
+
+.regimentBox.disabled {
+  cursor: not-allowed;
+  background: #030303;
+  border: solid 0px #000;
+}
+
+.supportBox {
+  width: 95%;
+  max-width: 60%;
+  max-height: 55%;
+  aspect-ratio: 0.3 / 0.15;
+  margin-left: 3%;
+  margin-right: 3%;
+  margin-top: 22px;
+  margin-bottom: 22px;
+  background: radial-gradient(
+    circle,
+    rgba(21, 23, 21, 1) 0%,
+    rgb(40, 43, 40) 100%
+  );
+  border: solid 2px #5b5757;
+}
+
+.supportBox:hover {
+  cursor: pointer;
+  background: #1c1c1c;
+}
+
+.supportBox:active {
+  background: #131313;
+  border: solid 1px #000;
+}
+
+.divisionSelector {
+  width: 100%;
+  height: 55%;
+  background-color: #100f0f;
+  border: 3px solid #222222;
+}
+
+.divisionTypeSelector {
+  width: 100%;
+  height: 80%;
+}
+
+.divRow {
+  width: 100%;
+  height: calc(100% / 5);
+  display: flex;
+}
+
+/* text stuff */
+
+p {
+  text-align: center;
+  color: white;
+  font-size: clamp(0.1rem, 0.5vw + 0.5rem, 1rem);
+  font-family: "Outfit", sans-serif;
+}
+
+/*fonts */
+/* font-family: "Xmind", sans-serif; */
+/*   font-family: "Outfit", sans-serif; */
+
+.info {
+  text-align: right;
+  color: white;
+  font-size: clamp(0.1rem, 0.5vw + 0.5rem, 1rem);
+  font-family: "Outfit", sans-serif;
+}
+
+/* buttons */
+
+.backButton {
+  margin-left: 25%;
+  margin-right: 25%;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  width: 100%;
+  height: 100%;
+  background-color: #222721;
+  border: 2px solid #827c7c;
+  border-radius: 13px;
+}
+
+.backButton:hover {
+  cursor: pointer;
+  background-color: #1c1c1c;
+}
+
+.backButton:active {
+  cursor: pointer;
+  background-color: #100f0f;
+}
+
+.divisionButton {
+  width: 50%;
+  height: 100%;
+  border-radius: 15px;
+  background-color: #0b0b0b;
+  border: solid #7e7e7e 1px;
+}
+
+.divisionButton:hover {
+  background-color: #000;
+}
+
+.disabled {
+  opacity: 0.35;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+/* Placed after .infoBox and .divisionSelector so .hide always hides whichever panel is inactive */
+.hide {
+  display: none;
+}

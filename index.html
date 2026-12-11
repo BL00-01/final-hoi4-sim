@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HOI4 Division Sandbox</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Xmind:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <script src="script.js" defer></script>
+    <div class="mainWindow">
+      <div class="aqua sectorContainer">
+        <div class="banner smallBar"></div>
+        <div class="gray bigBar" id="helpPanel">
+          <p class="helpText" id="helpText">
+            This is the information/help menu. Hover over an element, and this
+            box will explain what each of them means.
+          </p>
+        </div>
+        <div class="divisionBackground divContainer">
+          <div class="dark-gray supportCompany">
+            <div class="gridBox">
+              <button class="red supportBox"></button>
+            </div>
+            <div class="gridBox">
+              <button class="red supportBox"></button>
+            </div>
+            <div class="gridBox">
+              <button class="red supportBox"></button>
+            </div>
+            <div class="gridBox">
+              <button class="red supportBox"></button>
+            </div>
+            <div class="gridBox">
+              <button class="red supportBox"></button>
+            </div>
+          </div>
+          <div class="divisionBar">
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="0"
+                data-column="0"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="1"
+                data-column="0"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="2"
+                data-column="0"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="3"
+                data-column="0"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="4"
+                data-column="0"
+              ></button>
+            </div>
+          </div>
+          <div class="divisionBar">
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="0"
+                data-column="1"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="1"
+                data-column="1"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="2"
+                data-column="1"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="3"
+                data-column="1"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="4"
+                data-column="1"
+              ></button>
+            </div>
+          </div>
+          <div class="divisionBar">
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="0"
+                data-column="2"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="1"
+                data-column="2"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="2"
+                data-column="2"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="3"
+                data-column="2"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="4"
+                data-column="2"
+              ></button>
+            </div>
+          </div>
+          <div class="divisionBar">
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="0"
+                data-column="3"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="1"
+                data-column="3"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="2"
+                data-column="3"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="3"
+                data-column="3"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="4"
+                data-column="3"
+              ></button>
+            </div>
+          </div>
+          <div class="divisionBar">
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="0"
+                data-column="4"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="1"
+                data-column="4"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="2"
+                data-column="4"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="3"
+                data-column="4"
+              ></button>
+            </div>
+            <div class="gridBox">
+              <button
+                class="regimentBox"
+                data-index="4"
+                data-column="4"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="terrainModifiers sectorContainer">
+        <div class="infoBox" id="infoBox">
+          <!-- Column 1: Base Stats -->
+          <div class="statColumn">
+            <div class="statHeader">Base Stats</div>
+            <div class="statRow">
+              <span class="statLabel">Max Speed:</span>
+              <span class="statValue" data-stat="Speed">0.0 km/h</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">HP:</span>
+              <span class="statValue" data-stat="HP">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Organization:</span>
+              <span class="statValue" data-stat="Org">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Recovery Rate:</span>
+              <span class="statValue" data-stat="Recov.">0.00</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Weight:</span>
+              <span class="statValue" data-stat="Weight">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Supply use:</span>
+              <span class="statValue" data-stat="Supply">0.00</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Fuel Capacity:</span>
+              <span class="statValue" data-stat="Fuel Capacity">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Fuel Usage:</span>
+              <span class="statValue" data-stat="Fuel Usage">0.0</span>
+            </div>
+          </div>
+
+          <!-- Column 2: Combat Stats -->
+          <div class="statColumn">
+            <div class="statHeader">Combat Stats</div>
+            <div class="statRow">
+              <span class="statLabel">Soft attack:</span>
+              <span class="statValue" data-stat="Soft Attack">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Hard attack:</span>
+              <span class="statValue" data-stat="Hard Attack">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Air Attack:</span>
+              <span class="statValue" data-stat="Air Attack">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Defense:</span>
+              <span class="statValue" data-stat="Defence">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Breakthrough:</span>
+              <span class="statValue" data-stat="Breakthrough">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Piercing:</span>
+              <span class="statValue" data-stat="Pierce">0.0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Hardness:</span>
+              <span class="statValue" data-stat="Hardness">0.0%</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Combat width:</span>
+              <span class="statValue" data-stat="Width">0</span>
+            </div>
+          </div>
+
+          <!-- Column 3: Equipment & Manpower -->
+          <div class="statColumn">
+            <div class="statHeader">Equipment Cost</div>
+            <div class="statRow">
+              <span class="statLabel">Manpower:</span>
+              <span class="statValue" data-stat="Manpower">0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Training time:</span>
+              <span class="statValue" data-stat="Training">0</span>
+            </div>
+            <div class="statRow">
+              <span class="statLabel">Production cost:</span>
+              <span class="statValue" data-stat="Production cost">0</span>
+            </div>
+            <div class="statRow statRowStacked">
+              <span class="statLabel">Equipment:</span>
+              <span class="statValue statEquipmentList" data-stat="Equipment"
+                >—</span
+              >
+            </div>
+          </div>
+        </div>
+        <img
+          class="hoi4Logo"
+          src="images/Hoi4-logo.png"
+          style="width: 100%; max-height: 205px; height: auto"
+          id="hoi4Logo"
+          alt="Hearts of Iron IV Logo"
+        />
+        <img
+          id="divEditImage"
+          class="pls-hide"
+          src="images/divisioneditor.png"
+          style="width: 100%"
+          alt="Division Editor"
+        />
+
+        <div class="hide divisionSelector" id="divisionSelector">
+          <div class="flex bigBar">
+            <div class="sectorContainer2">
+              <p class="info">Make a selection to change or add battalion.</p>
+            </div>
+            <div class="center-content sectorContainer2">
+              <button class="backButton" id="backButton" onclick="back()">
+                <p>Back</p>
+              </button>
+            </div>
+          </div>
+          <div class="divisionTypeSelector">
+            <div class="divRow">
+              <button
+                data-unit="infantry"
+                class="divisionButton center-content"
+              >
+                <img
+                  class="icon"
+                  src="/images/infantryIcon.png"
+                  alt="Infantry"
+                />
+                <p>Infantry</p>
+              </button>
+              <button
+                data-unit="mechanized"
+                class="divisionButton center-content"
+              >
+                <img
+                  class="icon"
+                  src="/images/mechanizedIcon.png"
+                  alt="Mechanized"
+                />
+                <p>Mechanized</p>
+              </button>
+            </div>
+            <div class="divRow">
+              <button data-unit="cavalry" class="divisionButton center-content">
+                <img class="icon" src="/images/cavalryIcon.png" alt="Cavalry" />
+                <p>Cavalry</p>
+              </button>
+              <button
+                data-unit="artillery"
+                class="divisionButton center-content"
+              >
+                <img
+                  class="icon"
+                  src="/images/artilleryIcon.png"
+                  alt="Artillery"
+                />
+                <p>Artillery</p>
+              </button>
+            </div>
+            <div class="divRow">
+              <button
+                data-unit="medium-tank"
+                class="divisionButton center-content"
+              >
+                <img
+                  class="icon"
+                  src="/images/medium-tankIcon.png"
+                  alt="Medium Tank"
+                />
+                <p>Medium Tank</p>
+              </button>
+              <button
+                data-unit="mountaineer"
+                class="divisionButton center-content"
+              >
+                <img
+                  class="icon"
+                  src="/images/mountaineerIcon.png"
+                  alt="Mountaineer"
+                />
+                <p>Mountaineer</p>
+              </button>
+            </div>
+            <div class="divRow">
+              <button
+                data-unit="anti-air"
+                class="divisionButton center-content"
+              >
+                <img
+                  class="icon"
+                  src="/images/anti-airIcon.png"
+                  alt="Anti-Air"
+                />
+                <p>Anti-Air</p>
+              </button>
+              <button data-unit="ranger" class="divisionButton center-content">
+                <img class="icon" src="/images/rangerIcon.png" alt="Ranger" />
+                <p>Ranger</p>
+              </button>
+            </div>
+            <div class="divRow">
+              <button
+                data-unit="motorized"
+                class="divisionButton center-content"
+              >
+                <img
+                  class="icon"
+                  src="/images/motorizedIcon.png"
+                  alt="Motorized"
+                />
+                <p>Motorized</p>
+              </button>
+              <button
+                data-unit="anti-tank"
+                class="divisionButton center-content"
+              >
+                <img
+                  class="icon"
+                  src="/images/anti-tankIcon.png"
+                  alt="Anti-tank"
+                />
+                <p>Anti-tank</p>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
